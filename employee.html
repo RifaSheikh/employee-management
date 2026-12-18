@@ -51,12 +51,11 @@
                placeholder="Enter First Name"
                required>
 
-        <label>Last Name</label>
-
-        <input type="text"
-               id="lastName"
-               placeholder="Enter Last Name"
-               required>
+       <label>Middle Name</label>
+<input type="text"
+       id="middleName"
+       placeholder="Enter Middle Name"
+       required>
 
         <button type="submit">Submit</button>
 
@@ -69,16 +68,13 @@
 <script>
 
 function submitEmployee(event) {
-
     event.preventDefault();
 
     let first = document.getElementById("firstName").value;
-
-    let last = document.getElementById("lastName").value;
+    let middle = document.getElementById("middleName").value;
 
     document.getElementById("message").innerHTML =
-        "Employee Submitted: " + first + " " + last;
-
+        "Employee Submitted: " + first + " " + middle;
 }
 
 </script>
