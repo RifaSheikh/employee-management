@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Management</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+            padding: 40px;
+        }
+
+        .container {
+            width: 350px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 95%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        button {
+            background: #007bff;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Employee Management Form</h2>
+
+    <form onsubmit="submitEmployee(event)">
+
+        <label>First Name</label>
+
+        <input type="text"
+               id="firstName"
+               placeholder="Enter First Name"
+               required>
+
+        <label>Last Name</label>
+
+        <input type="text"
+               id="lastName"
+               placeholder="Enter Last Name"
+               required>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <p id="message"></p>
+
+</div>
+
+<script>
+
+function submitEmployee(event) {
+
+    event.preventDefault();
+
+    let first = document.getElementById("firstName").value;
+
+    let last = document.getElementById("lastName").value;
+
+    document.getElementById("message").innerHTML =
+        "Employee Submitted: " + first + " " + last;
+
+}
+
+</script>
+
+</body>
+</html>
